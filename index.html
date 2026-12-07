@@ -100,6 +100,12 @@ section h2{font-size:clamp(1.8rem,3.5vw,2.4rem);font-weight:800;margin-bottom:1.
 .offclock div{background:var(--pink);border-radius:18px;padding:1.4rem}
 .offclock h3{font-size:1.2rem;font-weight:600;margin-bottom:.35rem}
 .offclock p{margin:0}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.quote{margin:0;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:1.5rem;position:relative}
+.quote::before{content:"\201C";position:absolute;top:-.6rem;left:1rem;font-family:"Bricolage Grotesque",serif;font-size:3.5rem;line-height:1;color:var(--rose)}
+.quote blockquote{margin:.6rem 0 1rem;font-size:1.02rem}
+.quote figcaption{color:var(--soft);font-size:.95rem}
+.quote figcaption strong{color:var(--ink);display:block;font-weight:600}
 .contact p{max-width:36rem;color:var(--soft);margin:-.5rem 0 1.5rem}
 .copied{margin-left:.5rem;font-size:.9rem;color:var(--rose)}
 footer{padding:2rem 0 3rem;color:var(--soft);font-size:.9rem}
@@ -183,6 +189,20 @@ footer{padding:2rem 0 3rem;color:var(--soft);font-size:.9rem}
       <div class="stat"><div class="n">300</div><div class="l">AI test scenarios validated</div></div>
       <div class="stat"><div class="n">30%</div><div class="l">less manual reporting at Evaric</div></div>
       <div class="stat"><div class="n">35%</div><div class="l">sales growth at Corner Stone</div></div>
+    </div>
+  </section>
+
+  <section id="kind-words">
+    <h2>What It’s Like Working With Me (Apparently)</h2>
+    <div class="quotes">
+      <figure class="quote">
+        <blockquote>Sravya is a hard-working, fun-loving person. She takes her work very seriously and asks questions to make sure she gets it done correctly and to the best of her ability. She is a very open and approachable person who I can always go to for help. She isn’t afraid to try new things to grow and better herself.</blockquote>
+        <figcaption><strong>Emily Hutwagner</strong>Claims Lead, CapSpecialty</figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote>I worked with Sravya for a little under a year at CapSpecialty. She was eager to learn and happy to help with whatever was needed. She was friendly, funny, and got along well with everyone.</blockquote>
+        <figcaption><strong>Gloria Lee</strong>Senior Actuarial Analyst, CapSpecialty</figcaption>
+      </figure>
     </div>
   </section>
 
